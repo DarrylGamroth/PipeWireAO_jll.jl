@@ -10,7 +10,7 @@ For more details about JLL packages and how to use them, see `BinaryBuilder.jl` 
 
 The tarballs for `PipeWireAO_jll.jl` have been built from these sources:
 
-* git repository: https://github.com/DarrylGamroth/PipeWireAO.git (revision: `0731fa21e2e3d9fb89e6048c26b1877b9be982ba`)
+* git repository: https://github.com/DarrylGamroth/PipeWireAO.git (revision: `337bd2bb1623747af6822b1d9c7844525a6b12fe`)
 * files in directory, relative to originating `build_tarballs.jl`: `./bundled`
 
 ## Platforms
