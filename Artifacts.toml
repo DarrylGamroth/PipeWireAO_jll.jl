@@ -1,48 +1,48 @@
 [[PipeWireAO]]
 arch = "aarch64"
-git-tree-sha1 = "d3b7b75eb0a61e39b0ede156333e07deea243383"
+git-tree-sha1 = "5c19d7a7ea435aa6a0704e03c19a6e853eabb687"
 libc = "glibc"
 os = "linux"
 
     [[PipeWireAO.download]]
-    sha256 = "74cff2e27bbe53777fd86f5cda74a4ff164614a69a77b6ed2abcb7050c641d19"
+    sha256 = "1c018aa1861584041fa06ce92d539e7444a2722d0ff364470e426b8f15cfaafe"
     url = "https://github.com/DarrylGamroth/PipeWireAO_jll.jl/releases/download/PipeWireAO-v5.0.0+0/PipeWireAO.v5.0.0.aarch64-linux-gnu.tar.gz"
 [[PipeWireAO]]
 arch = "x86_64"
-git-tree-sha1 = "bdbe080bbe6368951bfa9136a69ebf42d5ff5bc8"
+git-tree-sha1 = "00ac774e0fb7eb766621cec045ef988431fbef16"
 libc = "glibc"
 os = "linux"
 
     [[PipeWireAO.download]]
-    sha256 = "a6b87827d66c22b8f9f34d0ae84a38a6afd7f9b2358383b6abbc49676bf5676e"
+    sha256 = "719a840d80f8700d48989f0fa42d516fbb090d8d26782e4eb3b1b3a1b9fa6e9c"
     url = "https://github.com/DarrylGamroth/PipeWireAO_jll.jl/releases/download/PipeWireAO-v5.0.0+0/PipeWireAO.v5.0.0.x86_64-linux-gnu.tar.gz"
 [[PipeWireAO]]
 arch = "x86_64"
-git-tree-sha1 = "e293d94d245d2632c92b2109a666532f7d263197"
+git-tree-sha1 = "37c302f61cf1556e4acf13110eb57c08b4fd095a"
 libc = "glibc"
 march = "avx2"
 os = "linux"
 
     [[PipeWireAO.download]]
-    sha256 = "357a6b5eda98e21bfdaa27660265e9f8e3478ca7a2ed2cc8f19e305a50dd50ab"
+    sha256 = "26c35bd4dad4a04bf33c8c3b11125db7f055c56640d7552939118b3b3def13c9"
     url = "https://github.com/DarrylGamroth/PipeWireAO_jll.jl/releases/download/PipeWireAO-v5.0.0+0/PipeWireAO.v5.0.0.x86_64-linux-gnu-march+avx2.tar.gz"
 [[PipeWireAO]]
 arch = "x86_64"
-git-tree-sha1 = "5ed2486cfed1a21df7c53c37ecd1bfab9bcfc77d"
+git-tree-sha1 = "58e3b462f6300ce978ef6691115b67d82bd5dc81"
 libc = "glibc"
 march = "avx512"
 os = "linux"
 
     [[PipeWireAO.download]]
-    sha256 = "c530c54c0a281ab5eee08326d38e801a1d1c0aae68ccf96af751b286af1b9774"
+    sha256 = "aab32948f708036fbc145b43aaa9e61432a68929e48b2a1b66343fbd808032d0"
     url = "https://github.com/DarrylGamroth/PipeWireAO_jll.jl/releases/download/PipeWireAO-v5.0.0+0/PipeWireAO.v5.0.0.x86_64-linux-gnu-march+avx512.tar.gz"
 [[PipeWireAO]]
 arch = "x86_64"
-git-tree-sha1 = "bdbe080bbe6368951bfa9136a69ebf42d5ff5bc8"
+git-tree-sha1 = "00ac774e0fb7eb766621cec045ef988431fbef16"
 libc = "glibc"
 march = "x86_64"
 os = "linux"
 
     [[PipeWireAO.download]]
-    sha256 = "a6b87827d66c22b8f9f34d0ae84a38a6afd7f9b2358383b6abbc49676bf5676e"
+    sha256 = "719a840d80f8700d48989f0fa42d516fbb090d8d26782e4eb3b1b3a1b9fa6e9c"
     url = "https://github.com/DarrylGamroth/PipeWireAO_jll.jl/releases/download/PipeWireAO-v5.0.0+0/PipeWireAO.v5.0.0.x86_64-linux-gnu-march+x86_64.tar.gz"
